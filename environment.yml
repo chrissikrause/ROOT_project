@@ -1,0 +1,27 @@
+name: root-project
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pytorch
+  - torchvision
+  - optuna
+  - xarray
+  - rioxarray
+  - rasterio
+  - geopandas
+  - shapely
+  - dask
+  - distributed
+  - tqdm
+  - openpyxl
+  - pyarrow
+  - tensorboard
+  - pip

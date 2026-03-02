@@ -1,0 +1,35 @@
+data/*
+runs
+output*
+
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv*/
+.env/
+
+# VS Code config
+.vscode/
+
+# Output files
+*.npy
+*.txt
+*.log
+*.csv
+*.tif
+*.tiff
+.png
+.pth
+.feather
+
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+
+
